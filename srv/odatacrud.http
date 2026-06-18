@@ -1,0 +1,34 @@
+GET http://localhost:4004/odata/v4/library-srv/BooksSet(fc779eb8-2c26-4e0a-be73-1ce54afe66f9)
+
+###
+POST http://localhost:4004/odata/v4/library-srv/BooksSet
+Content-Type: application/json
+
+{
+  "title": "Apurvai",
+  "author": "P L Deshpande",
+  "price" : 250,
+  "publishedDate": "1986-01-01",
+  "digitalCopy": true
+}
+
+
+
+###
+GET http://localhost:4004/odata/v4/library-srv/BooksSet
+
+###
+PUT http://localhost:4004/odata/v4/library-srv/BooksSet(09f4d53c-420c-489e-a2df-8bf5221c7716)
+Content-Type: application/json
+
+{
+  "title": "Batatyachi Chawl",
+  "author": "P L Deshpande",
+  "price" : 300,
+  "publishedDate": "1986-01-01",
+  "digitalCopy": false
+}
+
+###
+DELETE http://localhost:4004/odata/v4/library-srv/BooksSet(4ac92802-f1c2-4842-8860-c246dd054127)  
+

@@ -1,0 +1,6 @@
+ID,title,author,price,publishedDate,digitalCopy
+7f1e2d3a-0002-4b5c-8a9f-1234567890ab,"Clean Code","Robert C. Martin",34.99,2008-08-01T00:00:00Z,true
+7f1e2d3a-0003-4b5c-8a9f-1234567890ac,"Design Patterns","Erich Gamma",49.95,1994-10-31T00:00:00Z,false
+7f1e2d3a-0004-4b5c-8a9f-1234567890ad,"The Hobbit","J.R.R. Tolkien",14.99,1937-09-21T00:00:00Z,true
+7f1e2d3a-0005-4b5c-8a9f-1234567890ae,"Sapiens","Yuval Noah Harari",18.50,2011-01-01T00:00:00Z,false
+7f1e2d3a-0001-4b5c-8a9f-1234567890aa,"The Pragmatic Programmer","David Thomas",39.99,2019-09-13T00:00:00Z,true
