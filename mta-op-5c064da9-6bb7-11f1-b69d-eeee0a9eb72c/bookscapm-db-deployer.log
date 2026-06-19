@@ -1,0 +1,574 @@
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.191438] Added process: "web" (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.200582] Created app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.309083] Updating process: "web" (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.396947] Scaling process: "web" (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:36.675800] Uploading app package for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:36.871940] Updated app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:46.635507] Creating build for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.124858] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.192630] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.192743] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.968490] Security group rules were updated (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:48.338919] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.170735] Downloading app package... (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.544051] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.679888] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.827945] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.827972] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.828206] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182362] -----> Installing binaries (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182510] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182535] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182578] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182677] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 19 08:18:56.500#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30493#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182886] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914011] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914176] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914404] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.299028] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.299058] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300875] NODE_ENV=production (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300943] NODE_HOME=/tmp/contents2000083119/deps/0/node (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300980] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300984] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301078] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301088] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301211] -----> Building dependencies (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301224] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301330] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.874712] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.949710] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480132] up to date in 439ms (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480536] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480558] run `npm fund` for details (STDOUT, STG)#
+#2026 06 19 08:19:06.575#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30499#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:59.257759] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.715923] Exit status 0 (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.715973] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.716014] Uploading droplet... (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.716117] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.769828] Uploaded build artifacts cache (216B) (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:09.423686] Creating droplet for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:15.489711] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 06 19 08:19:16.671#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30510#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:15.510346] Uploading complete (STDOUT, STG)#
+#2026 06 19 08:19:26.828#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16545#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.612118] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:26.828#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16545#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.612148] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:26.828#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16545#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.678875] Staging complete for build 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, API)#
+#2026 06 19 08:19:26.828#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16545#
+[PollStageAppStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:19.808971] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.191438] Added process: "web" (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.200582] Created app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.309083] Updating process: "web" (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:15.396947] Scaling process: "web" (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:36.675800] Uploading app package for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:36.871940] Updated app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:46.635507] Creating build for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.124858] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.192630] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.192743] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:47.968490] Security group rules were updated (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:48.338919] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.170735] Downloading app package... (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.544051] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.679888] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.827945] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.827972] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:49.828206] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182362] -----> Installing binaries (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182510] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182535] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182578] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182677] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:54.182886] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914011] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914176] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:56.914404] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.299028] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.299058] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300875] NODE_ENV=production (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300943] NODE_HOME=/tmp/contents2000083119/deps/0/node (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300980] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.300984] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301078] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301088] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301211] -----> Building dependencies (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301224] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.301330] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.874712] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:57.949710] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480132] up to date in 439ms (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480536] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:58.480558] run `npm fund` for details (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:18:59.257759] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.715923] Exit status 0 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.715973] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.716014] Uploading droplet... (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.716117] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:08.769828] Uploaded build artifacts cache (216B) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:09.423686] Creating droplet for app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:15.489711] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:15.510346] Uploading complete (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.612118] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.612148] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:16.678875] Staging complete for build 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:19.808971] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 71a9e166-eae8-4723-ba46-5c6dc76fca71 (STDOUT, STG)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:26.902277] Updated app with guid e86e84a9-c2a5-4043-bfee-8e5c4e969760 ({:droplet_guid=>"401a5ea4-bae0-4982-8e00-431c810c752d"}) (STDOUT, API)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:27.572296] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance b0eb8ba6-08b5-4418-ac12-902e489f7adf (STDOUT, CELL)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:28.432523] Security group rules were updated (STDOUT, CELL)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:28.852201] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance b0eb8ba6-08b5-4418-ac12-902e489f7adf (STDOUT, CELL)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:35.252144] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:35.455344] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:35.886854] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:35.886885] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056510] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056772] { (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056787] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056790] { (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056795] "name": "bookscapm-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056799] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056801] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056804] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056808] "schema": "840853CF0BAE4057883BCD5EE95AD6F6", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056810] "database_id": "01f6c5e8-dd6b-4e33-a462-a01285be8347", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056815] "user": "840853CF0BAE4057883BCD5EE95AD6F6_15ESCJ6L7CCPY4DPXTOZCEVAN_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056820] "hdi_user": "840853CF0BAE4057883BCD5EE95AD6F6_15ESCJ6L7CCPY4DPXTOZCEVAN_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056824] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056830] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056833] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056835] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056837] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056839] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056841] } (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056844] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.056846] } (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.481875] @sap/hdi-deploy, version 5.6.1 (mode default), server version 4.00.000.00.1780992861 (4.0.0.0), cloud version 2026.2.18, node version 24.15.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.481926] Deployment started at 2026-06-19 08:19:36 (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.482669] Using hdb@2.29.4 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.500233] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.500473] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.503505] Collecting files... ok (0s 3ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.503529] 3 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.503659] 8 files collected (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.503792] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.503867] Target service: bookscapm-db (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.698695] Could not determine status of last build: Could not find any information about the previous deployment. (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.698814] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.698938] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.699102] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.699163] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.701651] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.701852] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.701962] Connecting to the container "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.773625] Connecting to the container "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 71ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:36.991#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-16538#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.773655] Locking the container "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.978807] Locking the container "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 205ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:36.978833] Synchronizing files with the container "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.202385] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.367689] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.367714] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.367817] Writing 11 items (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.739885] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.739949] Synchronizing files with the container "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 761ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740222] added files: [ (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740285] "src/gen/.hdiconfig", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740289] "src/gen/.hdinamespace", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740292] "src/gen/LibrarySrv.BooksSet.hdbview", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740307] "src/gen/cds.outbox.Messages.hdbtable", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740310] "src/gen/data/db-books.Books.csv", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740312] "src/gen/data/db-books.Books.hdbtabledata", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740315] "src/gen/db.books.Books.hdbtable", (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740318] "src/gen/db.books.Library.hdbtable" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740320] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740322] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740390] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740395] 8 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740655] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740727] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740749] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:37.740980] Deploying to the container "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.337276] Polling messages for request id: 14 (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380512] Starting make in the container "840853CF0BAE4057883BCD5EE95AD6F6" with 8 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380602] Disabling table replication for the container schema "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380618] Disabling table replication for the container schema "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 21ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380670] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380731] Migrating libraries... ok (0s 20ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380774] Making... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380824] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:38.380861] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392305] Preparing the make transaction... ok (0s 633ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392389] Deploying the configuration file "src/gen/.hdiconfig"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392406] Deploying the configuration file "src/gen/.hdiconfig"... ok (0s 42ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392424] Deploying the namespace file "src/gen/.hdinamespace"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392455] Deploying the namespace file "src/gen/.hdinamespace"... ok (0s 31ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392471] Adding "src/gen/LibrarySrv.BooksSet.hdbview" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392488] Adding "src/gen/LibrarySrv.BooksSet.hdbview" for deploy... ok (0s 34ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392494] Adding "src/gen/cds.outbox.Messages.hdbtable" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392496] Adding "src/gen/cds.outbox.Messages.hdbtable" for deploy... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392557] Adding "src/gen/data/db-books.Books.csv" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392573] Adding "src/gen/data/db-books.Books.csv" for deploy... ok (0s 47ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392577] Adding "src/gen/data/db-books.Books.hdbtabledata" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392594] Adding "src/gen/data/db-books.Books.hdbtabledata" for deploy... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392597] Adding "src/gen/db.books.Books.hdbtable" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392610] Adding "src/gen/db.books.Books.hdbtable" for deploy... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392616] Adding "src/gen/db.books.Library.hdbtable" for deploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392619] Adding "src/gen/db.books.Library.hdbtable" for deploy... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392676] Preparing... ok (0s 872ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392692] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392696] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392699] Expanding "src/gen/LibrarySrv.BooksSet.hdbview"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392714] Expanding "src/gen/cds.outbox.Messages.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392717] Expanding "src/gen/data/db-books.Books.hdbtabledata"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392726] Expanding "src/gen/db.books.Books.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392828] Expanding "src/gen/data/db-books.Books.hdbtabledata"... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392860] Expanding "src/gen/db.books.Library.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392863] Expanding "src/gen/db.books.Library.hdbtable"... ok (0s 19ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392890] Expanding "src/gen/db.books.Books.hdbtable"... ok (0s 24ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392892] Expanding "src/gen/LibrarySrv.BooksSet.hdbview"... ok (0s 27ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392895] Expanding "src/gen/cds.outbox.Messages.hdbtable"... ok (0s 25ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392897] Expanding... ok (0s 85ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392900] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392903] Precompiling "src/gen/LibrarySrv.BooksSet.hdbview"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392904] Precompiling "src/gen/cds.outbox.Messages.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392914] Precompiling "src/gen/data/db-books.Books.csv"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392922] Precompiling "src/gen/data/db-books.Books.hdbtabledata"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392946] Precompiling "src/gen/data/db-books.Books.hdbtabledata"... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392956] Precompiling "src/gen/data/db-books.Books.hdbtabledata$0.expand"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.392963] Expanded from "src/gen/data/db-books.Books.hdbtabledata" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393003] Precompiling "src/gen/data/db-books.Books.hdbtabledata$0.expand"... ok (0s 2ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393006] Precompiling "src/gen/db.books.Books.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393010] Precompiling "src/gen/data/db-books.Books.csv"... ok (0s 4ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393026] Precompiling "src/gen/db.books.Library.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393028] Precompiling "src/gen/LibrarySrv.BooksSet.hdbview"... ok (0s 11ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393098] Precompiling "src/gen/cds.outbox.Messages.hdbtable"... ok (0s 11ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393107] Precompiling "src/gen/db.books.Library.hdbtable"... ok (0s 9ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393109] Precompiling "src/gen/db.books.Books.hdbtable"... ok (0s 10ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393123] Precompiling... ok (0s 41ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393125] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393130] Merging... ok (0s 21ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393173] Calculating dependencies... ok (0s 147ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393184] Processing work list... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393199] Deploying "src/gen/cds.outbox.Messages.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393201] Deploying "src/gen/data/db-books.Books.csv"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393204] Deploying "src/gen/data/db-books.Books.hdbtabledata"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393245] Deploying "src/gen/data/db-books.Books.hdbtabledata"... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393264] Deploying "src/gen/db.books.Books.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393276] Deploying "src/gen/data/db-books.Books.csv"... ok (0s 204ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:39.393279] Deploying "src/gen/db.books.Library.hdbtable"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175524] Deploying "src/gen/cds.outbox.Messages.hdbtable"... ok (0s 224ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175551] Deploying "src/gen/db.books.Books.hdbtable"... ok (0s 222ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175554] Deploying "src/gen/data/db-books.Books.hdbtabledata$0.expand"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175556] Expanded from "src/gen/data/db-books.Books.hdbtabledata" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175559] Deploying "src/gen/db.books.Library.hdbtable"... ok (0s 32ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175564] Inserted 5 records of the data source file "db-books.Books.csv" into the target table "DB_BOOKS_BOOKS" (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175568] Deploying "src/gen/data/db-books.Books.hdbtabledata$0.expand"... ok (0s 560ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175570] Deploying "src/gen/LibrarySrv.BooksSet.hdbview"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175573] Deploying "src/gen/LibrarySrv.BooksSet.hdbview"... ok (0s 42ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175577] Processing work list... ok (0s 851ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175583] Finalizing... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175588] Finalizing... ok (0s 107ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175592] Make succeeded (0 warnings): 8 files deployed (effective 9), 0 files undeployed (effective 0), 0 dependent files redeployed (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175597] Making... ok (2s 119ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175599] Enabling table replication for the container schema "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175601] Enabling table replication for the container schema "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 14ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175624] Starting make in the container "840853CF0BAE4057883BCD5EE95AD6F6" with 8 files to deploy, 0 files to undeploy... ok (2s 200ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175627] Deploying to the container "840853CF0BAE4057883BCD5EE95AD6F6"... ok (2s 435ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175939] No default-access-role handling needed; global role "840853CF0BAE4057883BCD5EE95AD6F6::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.175964] Unlocking the container "840853CF0BAE4057883BCD5EE95AD6F6"... (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.176728] Unlocking the container "840853CF0BAE4057883BCD5EE95AD6F6"... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.177318] Deployment to container 840853CF0BAE4057883BCD5EE95AD6F6 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.178326] Deployment ended at 2026-06-19 08:19:40 (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.178790] (4s 247ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.192543] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.192573] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.192577] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.192583] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.192585] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.259900] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.767823] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance b0eb8ba6-08b5-4418-ac12-902e489f7adf (STDOUT, CELL)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:40.767864] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance b0eb8ba6-08b5-4418-ac12-902e489f7adf (STDOUT, CELL)#
+#2026 06 19 08:19:47.476#Z#DEBUG#5c064da9-6bb7-11f1-b69d-eeee0a9eb72c.bookscapm-db-deployer#flowable-async-job-executor-thread-30527#
+[PollExecuteTaskStatusExecution] e86e84a9-c2a5-4043-bfee-8e5c4e969760 [2026-06-19T08:19:43.248679] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance b0eb8ba6-08b5-4418-ac12-902e489f7adf (STDOUT, CELL)#
