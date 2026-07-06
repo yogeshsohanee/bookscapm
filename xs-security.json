@@ -6,6 +6,14 @@
     {
       "name": "uaa.user",
       "description": "UAA"
+    },
+    {
+      "name": "$XSAPPNAME.Admin",
+      "description": "Admin"
+    },
+    {
+      "name": "$XSAPPNAME.Kids",
+      "description": "Kids"
     }
   ],
   "role-templates": [
@@ -15,6 +23,32 @@
       "scope-references": [
         "uaa.user"
       ]
+    },
+    {
+      "name": "Admin",
+      "description": "UAA",
+      "scope-references": [
+        "$XSAPPNAME.Admin"
+      ]
+    },
+    {
+      "name": "Kids",
+      "description": "UAA",
+      "attribute-references": [
+        {
+          "name": "booksAgeGroup"
+        }
+      ],
+      "scope-references": [
+        "$XSAPPNAME.Kids"
+      ]
     }
+  ],
+  "role-collections":[
+    {"name": "AdminRoleCollection", "description": "Role Collection for Admin", "role-template-references": ["$XSAPPNAME.Admin"]},
+    {"name": "KidsRoleCollection", "description": "Role Collection for Kids", "role-template-references": ["$XSAPPNAME.Kids"]}
+  ],
+  "attributes":[
+    {"name": "booksAgeGroup", "description": "Books Age Group", "valueType": "s", "valueRequired": false}
   ]
 }

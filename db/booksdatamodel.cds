@@ -12,7 +12,7 @@ entity Books {
         price          : Decimal(10, 2);
         publishedDate  : DateTime;
         digitalCopy    : Boolean;
-        booksAgeGroupo : BooksAgeGroup;
+        booksAgeGroup : BooksAgeGroup;
 }
 
 entity Library {
